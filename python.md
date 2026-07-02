@@ -69,6 +69,8 @@ plt.savefig('../Images/Distribution_of_leadtime.png',
 plt.show()
 ```
 
+![Distribution_of_Leadtime](images/Distribution_of_leadtime.png)
+
 ### Does lead time affect cancellation?
 ```python
 plt.figure(figsize=(8,5))
@@ -89,6 +91,7 @@ plt.savefig('../Images/lead_time_vs_cancellation.png',
             bbox_inches='tight')
 plt.show()
 ```
+![Leadtime_vs_cancellation](images/lead_time_vs_cancellation.png)
 
 ### Are repeat guests less likely to cancel?
 ```python
@@ -121,6 +124,8 @@ plt.savefig('../Images/cancellationrate_by_guesttype.png',
             bbox_inches='tight')
 plt.show()
 ```
+![Cancellation_rate_by_guesttype](images/cancellationrate_by_guesttype.png)
+
 ### Do Deposits Reduce Cancellations?
 ```python
 deposit_cancel = (
@@ -148,6 +153,7 @@ plt.savefig('../Images/cancellation_rate_by_deposit.png',
             bbox_inches='tight')
 plt.show()
 ```
+![Cancellation_rate_by_deposit](images/cancellation_rate_by_deposit.png)
 
 ### Does Stay Duration Influence Cancellations?
 ```python
@@ -170,6 +176,7 @@ plt.savefig('../Images/stayduration_vs_cancellation.png',
             bbox_inches='tight')
 plt.show()
 ```
+![stayduration_vs_cancellation](images/stayduration_vs_cancellation.png)
 
 ### Do Customers with More Special Requests Cancel More Frequently?
 ```python
@@ -199,6 +206,7 @@ plt.savefig('../Images/special_requests_vs_cancellation.png',
 
 plt.show()
 ```
+![special_requests_vs_cancellation](images/special_requests_vs_cancellation.png)
 
 ### Export to csv
 ```python
