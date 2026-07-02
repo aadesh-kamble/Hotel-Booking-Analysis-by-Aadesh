@@ -69,12 +69,12 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 ## Business Recommendations
 
 1. Implement dynamic pricing during peak demand months (July–August), when both Revenue and ADR reach their highest levels, and introduce promotional offers during lower-demand months such as January, February, November, and December to improve occupancy.
-2. Prioritize revenue optimization for City Hotels, as they generate approximately $14.4M in revenue compared to $11.6M for Resort Hotels. At the same time, focus on reducing the 42% cancellation rate observed in City Hotels.
-3. Strengthen partnerships with the Online TA segment, which contributes the highest revenue ($13.7M), while encouraging more direct bookings to reduce dependency on third-party booking platforms and associated commission costs.
-4. Review booking policies for the Groups segment, which has the highest cancellation rate (61%). Consider requiring advance deposits or stricter cancellation terms to minimize revenue loss.
-5. Encourage Non-Refundable booking options, as they exhibit the lowest cancellation behavior compared to No Deposit and Refundable bookings. Promote these plans through discounts or exclusive offers.
+2. Prioritize revenue optimization for **City Hotels**, as they generate approximately **$14.4M** in revenue compared to $11.6M for Resort Hotels. At the same time, focus on reducing the **42% cancellation rate** observed in City Hotels.
+3. Strengthen partnerships with the **Online TA** segment, which contributes the highest revenue ($13.7M), while encouraging more direct bookings to reduce dependency on third-party booking platforms and associated commission costs.
+4. Review booking policies for the Groups segment, which has the highest cancellation rate (61%). Consider requiring **advance deposits** or stricter cancellation terms to minimize revenue loss.
+5. Encourage **Non-Refundable booking** options, as they exhibit the lowest cancellation behavior compared to No Deposit and Refundable bookings. Promote these plans through discounts or exclusive offers.
 6. Implement targeted communication for long lead-time bookings, since cancellation rates increase significantly as lead time increases. Automated reminders and flexible modification options may help reduce last-minute cancellations.
 7. Develop customer retention initiatives, as New Guests (115,578) significantly outnumber Repeat Guests (3,810). Introducing loyalty programs, personalized offers, and post-stay engagement can improve repeat business.
-8. Optimize hotel operations for short stays, as Short Stay bookings dominate the dataset. Streamline housekeeping schedules, room turnaround times, and check-in/check-out processes to improve operational efficiency.
-9. Focus international marketing efforts on high-performing countries, particularly Portugal (PRT), the United Kingdom (GBR), France (FRA), Spain (ESP), and Germany (DEU), while exploring growth opportunities in lower-contributing markets.
+8. Optimize hotel operations for **short stays**, as Short Stay bookings dominate the dataset. Streamline housekeeping schedules, room turnaround times, and check-in/check-out processes to improve operational efficiency.
+9. Focus international marketing efforts on high-performing countries, particularly **Portugal (PRT)**, the United Kingdom (GBR), France (FRA), Spain (ESP), and Germany (DEU), while exploring growth opportunities in lower-contributing markets.
 10. Leverage guest preference data to enhance the customer experience. Since most guests submit 0–1 special requests, proactively offering personalized add-on services or upgrades during booking may increase guest satisfaction and ancillary revenue.
