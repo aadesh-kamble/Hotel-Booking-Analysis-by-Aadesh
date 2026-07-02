@@ -62,6 +62,7 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 ### 3. Guest Behavior & Operational Insights Dashboard ###
 ![Guest_Behavious_and_Operations Dashboard](images/Guest_behavious_and_operations.png)
 
+---
 [Click to view the Dashboard on Tableau Public](https://public.tableau.com/app/profile/aadesh.kamble/viz/HotelbookingOperationsDash/GuestBehaviorOperationalInsights?publish=yes)
 ---
 
