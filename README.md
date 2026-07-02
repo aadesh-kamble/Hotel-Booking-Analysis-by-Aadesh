@@ -2,14 +2,17 @@
 
 ## 📌 Project Overview
 
-This project analyzes hotel booking data using MySQL, Python and Tableau to identify booking trends, customer behavior, revenue drivers and cancellation patterns.
+This project analyzes hotel booking data to understand booking behavior, revenue generation, cancellations, and customer trends. The objective is to identify business opportunities that improve revenue, reduce cancellations, and optimize hotel operations through data-driven insights.
 
 ---
 
 ## 🎯 Business Problem
 
-Hotel management wants to understand customer booking behavior, reduce cancellations and maximize revenue.
-
+- Understand revenue performance across hotels and countries.
+- Analyze booking patterns and seasonality.
+- Identify major contributors to hotel cancellations.
+- Evaluate customer booking behavior.
+- Recommend strategies to improve occupancy and profitability.
 ---
 
 ## 🎯 Objectives
@@ -21,7 +24,17 @@ Hotel management wants to understand customer booking behavior, reduce cancellat
 - Provide business recommendations
 
 ---
+## Dataset
 
+| Item | Description |
+|------|---------|
+|Source|Kaggle|
+|Records|119,390|
+|Hotels|City Hotel & Resort Hotel|
+
+
+
+---
 ## 🛠 Tools Used
 
 | Tool | Purpose |
@@ -35,14 +48,19 @@ Hotel management wants to understand customer booking behavior, reduce cancellat
 
 ## 📂 Project Structure
 
-(Will be added this later.)
+1. Data collection
+2. Data cleaning(SQL)
+3. Feature Engineering
+4. Exploratory Data Analysis (Python)
+5. Hypothesis Testing (Python)
+6. Dashboard Development (Tableau)
+7. Business Insights & Recommendations
 
 ---
 
 ## 📊 Dashboard
 
-(I'll add screenshots later.)
-
+![Business Dashboard](images/business_dashboard.png)
 ---
 
 ## 💡 Business Recommendations
