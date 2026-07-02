@@ -13,15 +13,7 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 - Identify major contributors to hotel cancellations.
 - Evaluate customer booking behavior.
 - Recommend strategies to improve occupancy and profitability.
----
 
-## 🎯 Objectives
-
-- Analyze booking trends
-- Analyze revenue
-- Study customer behavior
-- Identify cancellation patterns
-- Provide business recommendations
 
 ---
 ## Dataset
