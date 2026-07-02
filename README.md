@@ -44,12 +44,13 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 2. Data cleaning(SQL)
 3. Feature Engineering
 4. Exploratory Data Analysis (Python)
-5. Hypothesis Testing (Python)
-6. Dashboard Development (Tableau)
-7. Business Insights & Recommendations
+5. Dashboard Development (Tableau)
+6. Business Insights & Recommendations
 
 ---
 
+
+---
 ## Dashboard
 ### 1. Business Performance Dashboard ###
 ![Business Performance Dashboard](images/Business_Performance.png)
