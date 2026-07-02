@@ -1,12 +1,12 @@
 # Hotel Booking Analytics
 
-## 📌 Project Overview
+## Project Overview
 
 This project analyzes hotel booking data to understand booking behavior, revenue generation, cancellations, and customer trends. The objective is to identify business opportunities that improve revenue, reduce cancellations, and optimize hotel operations through data-driven insights.
 
 ---
 
-## 🎯 Business Problem
+## Business Problem
 
 - Understand revenue performance across hotels and countries.
 - Analyze booking patterns and seasonality.
@@ -27,7 +27,7 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 
 
 ---
-## 🛠 Tools Used
+## Tools Used
 
 | Tool | Purpose |
 |------|---------|
@@ -38,7 +38,7 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 1. Data collection
 2. Data cleaning(SQL)
@@ -50,7 +50,7 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 
 ---
 
-## 📊 Dashboard
+## Dashboard
 ### 1. Business Performance Dashboard ###
 ![Business Performance Dashboard](images/Business_Performance.png)
 
@@ -66,7 +66,7 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 [Click to view the Dashboard on Tableau Public](https://public.tableau.com/app/profile/aadesh.kamble/viz/HotelbookingOperationsDash/GuestBehaviorOperationalInsights?publish=yes)
 ---
 
-## 💡 Business Recommendations
+## Business Recommendations
 
 1. Implement dynamic pricing during peak demand months (July–August), when both Revenue and ADR reach their highest levels, and introduce promotional offers during lower-demand months such as January, February, November, and December to improve occupancy.
 2. Prioritize revenue optimization for City Hotels, as they generate approximately $14.4M in revenue compared to $11.6M for Resort Hotels. At the same time, focus on reducing the 42% cancellation rate observed in City Hotels.
