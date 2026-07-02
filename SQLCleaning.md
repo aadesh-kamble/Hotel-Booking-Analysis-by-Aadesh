@@ -1,0 +1,43 @@
+1. Created table in SQL
+```SQL
+CREATE TABLE actualdata_hotelbooking (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    hotel VARCHAR(50),
+    is_canceled INT,
+    lead_time INT,
+    arrival_date_year INT,
+    arrival_date_month VARCHAR(20),
+    arrival_date_week_number INT,
+    arrival_date_day_of_month INT,
+    stays_in_weekend_nights INT,
+    stays_in_week_nights INT,
+    adults INT,
+    children DECIMAL(5 , 1 ),
+    babies INT,
+    meal VARCHAR(20),
+    country VARCHAR(10),
+    market_segment VARCHAR(50),
+    distribution_channel VARCHAR(50),
+    is_repeated_guest INT,
+    previous_cancellations INT,
+    previous_bookings_not_canceled INT,
+    reserved_room_type VARCHAR(10),
+    assigned_room_type VARCHAR(10),
+    booking_changes INT,
+    deposit_type VARCHAR(50),
+    agent VARCHAR(50),
+    company VARCHAR(50),
+    days_in_waiting_list INT,
+    customer_type VARCHAR(50),
+    adr DECIMAL(10 , 2 ),
+    required_car_parking_spaces INT,
+    total_of_special_requests INT,
+    reservation_status VARCHAR(20),
+    reservation_status_date DATE,
+    name VARCHAR(100),
+    email VARCHAR(100),
+    phone_number VARCHAR(30),
+    credit_card VARCHAR(30)
+);
+```
+
