@@ -69,3 +69,138 @@ plt.savefig('../Images/Distribution_of_leadtime.png',
 plt.show()
 ```
 
+### Does lead time affect cancellation?
+```python
+plt.figure(figsize=(8,5))
+
+sns.boxplot(
+    data=df,
+    x='is_canceled',
+    y='lead_time'
+)
+
+plt.xticks([0,1], ['Not Canceled','Canceled'])
+
+plt.title('Lead Time vs Cancellation')
+plt.xlabel('Booking Status')
+plt.ylabel('Lead Time (Days)')
+plt.savefig('../Images/lead_time_vs_cancellation.png',
+            dpi=300,
+            bbox_inches='tight')
+plt.show()
+```
+
+### Are repeat guests less likely to cancel?
+```python
+repeat_cancel = (
+    df.groupby('is_repeated_guest')['is_canceled']
+      .mean()
+      .reset_index()
+)
+
+repeat_cancel['is_canceled'] *= 100
+
+repeat_cancel['is_repeated_guest'] = repeat_cancel['is_repeated_guest'].map({
+    0:'New Guest',
+    1:'Repeat Guest'
+})
+
+plt.figure(figsize=(6,5))
+
+sns.barplot(
+    data=repeat_cancel,
+    x='is_repeated_guest',
+    y='is_canceled'
+)
+
+plt.title('Cancellation Rate by Guest Type')
+plt.xlabel('Guest Type')
+plt.ylabel('Cancellation Rate (%)')
+plt.savefig('../Images/cancellationrate_by_guesttype.png',
+            dpi=300,
+            bbox_inches='tight')
+plt.show()
+```
+### Do Deposits Reduce Cancellations?
+```python
+deposit_cancel = (
+    df.groupby('deposit_type')['is_canceled']
+      .mean()
+      .reset_index()
+)
+
+deposit_cancel['is_canceled'] *= 100
+
+plt.figure(figsize=(8,5))
+
+sns.barplot(
+    data=deposit_cancel,
+    x='deposit_type',
+    y='is_canceled'
+)
+
+plt.title('Cancellation Rate by Deposit Type')
+plt.xlabel('Deposit Type')
+plt.ylabel('Cancellation Rate (%)')
+plt.ylim(0, 100)
+plt.savefig('../Images/cancellation_rate_by_deposit.png',
+            dpi=300,
+            bbox_inches='tight')
+plt.show()
+```
+
+### Does Stay Duration Influence Cancellations?
+```python
+plt.figure(figsize=(8,5))
+
+sns.boxplot(
+    data=df,
+    x='is_canceled',
+    y='total_stay'
+)
+
+plt.xticks([0,1], ['Not Canceled','Canceled'])
+
+plt.title('Stay Duration vs Cancellation')
+plt.xlabel('Booking Status')
+plt.ylabel('Total Stay (Nights)')
+plt.ylim(0, 100)
+plt.savefig('../Images/stayduration_vs_cancellation.png',
+            dpi=300,
+            bbox_inches='tight')
+plt.show()
+```
+
+### Do Customers with More Special Requests Cancel More Frequently?
+```python
+special_request_cancel = (
+    df.groupby('total_of_special_requests')['is_canceled']
+      .mean()
+      .reset_index()
+)
+
+special_request_cancel['is_canceled'] *= 100
+
+plt.figure(figsize=(8,5))
+
+sns.barplot(
+    data=special_request_cancel,
+    x='total_of_special_requests',
+    y='is_canceled'
+)
+
+plt.title('Cancellation Rate by Number of Special Requests')
+plt.xlabel('Number of Special Requests')
+plt.ylabel('Cancellation Rate (%)')
+
+plt.savefig('../Images/special_requests_vs_cancellation.png',
+            dpi=300,
+            bbox_inches='tight')
+
+plt.show()
+```
+
+### Export to csv
+```python
+df.to_csv('hotel_bookings_cleanedpython.csv', index=False)
+```
