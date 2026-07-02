@@ -51,10 +51,15 @@ This project analyzes hotel booking data to understand booking behavior, revenue
 ---
 
 ## 📊 Dashboard
-
+### 1. Business Performance Dashboard ###
 ![Business Performance Dashboard](images/Business_Performance.png)
+
+### 2. Cancellation Risk Analysis Dashboard ###
 ![Cancellation_Risk_Analysis_Dashboard](images/Cancellation_Risk_Analysis.png)
+
+### 3. Guest Behavior & Operational Insights Dashboard ###
 ![Guest_Behavious_and_Operations Dashboard](images/Guest_behavious_and_operations.png)
+
 ---
 
 ## 💡 Business Recommendations
